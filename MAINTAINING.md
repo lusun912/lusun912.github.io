@@ -4,7 +4,7 @@
 
 Edit `_data/publications.yml`. Each record has a stable `id`, `type` (`journal`, `conference`, or `preprint`), bibliographic `year`, `title`, `authors` (Markdown), and `venue`. Optional fields are `status` and `links` (each has `label` and `url`). Preserve author order and only add verified publication details. Keep accepted work explicitly marked until the final proceedings are available.
 
-The publication page is a plain, year-grouped HTML list without counts or filtering controls. Research selections reference data IDs, so titles and years need updating in one place. When adding a selected paper, use its exact ID in `_pages/research.md`. Keep IDs stable because existing links and external bookmarks may use them. Prefer verified DOI or paper-specific publisher/proceedings URLs; do not guess identifiers or substitute a generic conference homepage for an unavailable paper.
+The publication page is a plain, year-grouped HTML list without counts or filtering controls. A simple inline [Conference], [Journal] or [Preprint] label precedes the venue. Publication links appear inline after the venue, pages and location; do not add code links. Research selections reference data IDs, so titles and years need updating in one place. When adding a selected paper, use its exact ID in `_pages/research.md`. Keep IDs stable because existing links and external bookmarks may use them. Prefer verified DOI or paper-specific publisher/proceedings URLs; do not guess identifiers or substitute a generic conference homepage for an unavailable paper.
 
 ## Academic profile
 
