@@ -17,6 +17,8 @@ The publication page is a plain, year-grouped HTML list without counts or filter
 
 The CV is accessed through the "Full academic CV" link in About Me. Keep it focused on Appointments, Education and Academic Service. The main navigation contains Publications, Research, Teaching, Alumni and Photos.
 
+Keep academic service in two compact paragraphs for conferences and journals, preserving all confirmed venues and years from the owner's CV and updates. Do not replace the full history with only recent appointments, infer continuous year ranges across gaps, or format each venue as a separate list item.
+
 The `futuresun912` GitHub profile is the research-code account. The website repository is `lusun912/lusun912.github.io`; these are intentionally different.
 
 Alumni destinations describe positions taken after leaving the group. Confirm names and employers before changing them. As of 2026-12-08 the owner has asked to retain the original employer wording for Weijia Lin pending confirmation.

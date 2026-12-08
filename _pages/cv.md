@@ -26,12 +26,6 @@ redirect_from:
 
 ## Academic Service
 
-Program committee and reviewing service, including appointments for 2027:
+**Program committees and conference reviewing:** NeurIPS (2025–2026); ICLR (2026–2027); AAAI (2022–2027); IJCAI (2021–2024, 2026); ICDM (2026); AAMAS (2027); AISTATS (2027); ECAI (2023–2024); ICPR (2022).
 
-- **AAAI:** 2026, 2027
-- **AAMAS:** 2027
-- **AISTATS:** 2027
-- **ICDM:** 2026
-- **ICLR:** 2026, 2027
-- **IJCAI:** 2026
-- **NeurIPS:** 2025, 2026
+**Journal reviewing:** IEEE Transactions on Neural Networks and Learning Systems (TNNLS, 2021–2024); IEEE Transactions on Image Processing (TIP, 2022); Pattern Recognition (2022–2023); IEICE Transactions on Information and Systems (2020); IEEE Intelligent Systems (2020); Neurocomputing (2020); Information Fusion (2020); Applied Soft Computing (2020).
