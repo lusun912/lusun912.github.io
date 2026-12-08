@@ -15,6 +15,8 @@ The publication page is a plain, year-grouped HTML list without counts or filter
 - Navigation: `_data/navigation.yml`
 - Public contact and profile links: `_config.yml`
 
+The CV is accessed through the "Full academic CV" link in About Me. Keep it focused on Appointments, Education and Academic Service. The main navigation contains Publications, Research, Teaching, Alumni and Photos.
+
 The `futuresun912` GitHub profile is the research-code account. The website repository is `lusun912/lusun912.github.io`; these are intentionally different.
 
 Alumni destinations describe positions taken after leaving the group. Confirm names and employers before changing them. As of 2026-12-08 the owner has asked to retain the original employer wording for Weijia Lin pending confirmation.
