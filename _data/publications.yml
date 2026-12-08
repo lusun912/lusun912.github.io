@@ -1,4 +1,6 @@
-# Publication records. Preserve author order and use the bibliographic publication year.
+# Publication records. Preserve author order.
+# Group conference papers by event year; journals and preprints by bibliographic year.
+# citation_year preserves a different publisher-recommended citation year when needed.
 - id: one-generator-any-budget
   type: conference
   year: 2027
@@ -145,25 +147,6 @@
   links:
   - label: DOI
     url: https://doi.org/10.1145/3626772.3657922
-- id: partial-multi-label-learning-with-a-few-accurately-labeled-data
-  type: conference
-  year: 2024
-  title: Partial Multi-label Learning with a Few Accurately Labeled Data
-  authors: Haruhi Mizuguchi, Keigo Kimura, Mineichi Kudo and **Lu Sun**
-  venue: 'in PRICAI 2023: Trends in Artificial Intelligence, Lecture Notes in Computer Science, 14326: 79-90, 2024.'
-  links:
-  - label: DOI
-    url: https://doi.org/10.1007/978-981-99-7022-3_7
-- id: incomplete-multi-view-weak-label-learning-with-noisy-features-and-imbalanced-labels
-  type: conference
-  year: 2024
-  title: Incomplete Multi-View Weak-Label Learning with Noisy Features and Imbalanced Labels
-  authors: Zhiwei Li, Zijian Yang, **Lu Sun**, Mineichi Kudo and Keigo Kimura
-  venue: 'in PRICAI 2023: Trends in Artificial Intelligence, Lecture Notes in Computer Science, 14326: 124-130,
-    2024.'
-  links:
-  - label: DOI
-    url: https://doi.org/10.1007/978-981-99-7022-3_12
 - id: exclusive-sparse-tensor
   type: conference
   year: 2023
@@ -174,6 +157,28 @@
   links:
   - label: DOI
     url: https://doi.org/10.1109/ICDM58522.2023.00049
+- id: partial-multi-label-learning-with-a-few-accurately-labeled-data
+  type: conference
+  year: 2023
+  citation_year: 2024
+  title: Partial Multi-label Learning with a Few Accurately Labeled Data
+  authors: Haruhi Mizuguchi, Keigo Kimura, Mineichi Kudo and **Lu Sun**
+  venue: 'in PRICAI 2023: Trends in Artificial Intelligence, Lecture Notes in Computer Science, 14326: 79-90,
+    Jakarta, Indonesia.'
+  links:
+  - label: DOI
+    url: https://doi.org/10.1007/978-981-99-7022-3_7
+- id: incomplete-multi-view-weak-label-learning-with-noisy-features-and-imbalanced-labels
+  type: conference
+  year: 2023
+  citation_year: 2024
+  title: Incomplete Multi-View Weak-Label Learning with Noisy Features and Imbalanced Labels
+  authors: Zhiwei Li, Zijian Yang, **Lu Sun**, Mineichi Kudo and Keigo Kimura
+  venue: 'in PRICAI 2023: Trends in Artificial Intelligence, Lecture Notes in Computer Science, 14326: 124-130,
+    Jakarta, Indonesia.'
+  links:
+  - label: DOI
+    url: https://doi.org/10.1007/978-981-99-7022-3_12
 - id: structured-sparse-multi-task-learning-with-generalized-group-lasso
   type: conference
   year: 2023
