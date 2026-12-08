@@ -22,4 +22,4 @@ I received my B.S. from Wuhan University (2009), M.S. from Northeast Normal Univ
 **Office:** Room 408, Resilient Society Innovation Center, Tohoku University<br>
 468-1 Aramaki Aza Aoba, Aoba-ku, Sendai 980-0845, Japan
 
-**Current research group:** [Shiga Laboratory at Tohoku University](https://shiga-lab.org/members.html)
+**Current research group:** [Shiga Laboratory at Tohoku University](https://shiga-lab.org/en/index.html)
