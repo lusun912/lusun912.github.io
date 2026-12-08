@@ -144,6 +144,9 @@
   authors: Jiahui Xu, **Lu Sun** and Dengji Zhao
   venue: in Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information
     Retrieval (SIGIR 2024), 2527-2531, 2024, Washington D.C., USA.
+  links:
+  - label: DOI
+    url: https://doi.org/10.1145/3626772.3657922
 - id: partial-multi-label-learning-with-a-few-accurately-labeled-data
   type: conference
   year: 2024
@@ -170,6 +173,9 @@
   authors: Weijia Lin, Jiankun Wang, **Lu Sun**, Mineichi Kudo and Keigo Kimura
   venue: in Proceedings of the 23rd IEEE International Conference on Data Mining (ICDM 2023), 398-407, 2023, Shanghai,
     China.
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/ICDM58522.2023.00049
 - id: structured-sparse-multi-task-learning-with-generalized-group-lasso
   type: conference
   year: 2023
@@ -207,6 +213,9 @@
   authors: Zijian Yang, Zhiwei Li and **Lu Sun**
   venue: in Proceedings of the 32nd International Joint Conference on Artificial Intelligence (IJCAI 2023), 4486-4494,
     2023, Macao, China.
+  links:
+  - label: DOI
+    url: https://doi.org/10.24963/ijcai.2023/499
 - id: fed-sc-one-shot-federated-subspace-clustering-over-high-dimensional-data
   type: conference
   year: 2023
@@ -214,6 +223,9 @@
   authors: Songjie Xie, Youlong Wu, Kewen Liao, Lu Chen, Chengfei Liu, Haifeng Shen, MingJian Tang, **Lu Sun**
   venue: in Proceedings of the 39th IEEE International Conference on Data Engineering (ICDE 2023), 2905-2918, 2023,
     Anaheim, California, USA.
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/ICDE55515.2023.00222
 - id: multi-task-personalized-learning-with-sparse-network-lasso
   type: conference
   year: 2022
@@ -221,6 +233,9 @@
   authors: Jiankun Wang and **Lu Sun**
   venue: in Proceedings of the 31st International Joint Conference on Artificial Intelligence (IJCAI 2022), 3516-3522,
     2022, Vienna, Austria.
+  links:
+  - label: DOI
+    url: https://doi.org/10.24963/ijcai.2022/488
 - id: efficient-leave-one-out-evaluation-of-kernelized-implicit-mappings
   type: conference
   year: 2022
@@ -228,6 +243,9 @@
   authors: Mineichi Kudo, Keigo Kimura, Shumpei Morishita and **Lu Sun**
   venue: in Proceedings of the joint IAPR International Workshops on Structural and Syntactic Pattern Recognition
     and Statistical Techniques in Pattern Recognition (S+SSPR 2022), 223-232, 2022, Montreal, Canada.
+  links:
+  - label: DOI
+    url: https://doi.org/10.1007/978-3-031-23028-8_23
 - id: realization-of-autoencoders-by-kernel-methods
   type: conference
   year: 2022
@@ -235,6 +253,9 @@
   authors: Shumpei Morishita, Mineichi Kudo, Keigo Kimura and **Lu Sun**
   venue: in Proceedings of the joint IAPR International Workshops on Structural and Syntactic Pattern Recognition
     and Statistical Techniques in Pattern Recognition (S+SSPR 2022), 1-10, 2022, Montreal, Canada.
+  links:
+  - label: DOI
+    url: https://doi.org/10.1007/978-3-031-23028-8_1
 - id: retargeted-regression-methods-for-multi-label-learning
   type: conference
   year: 2022
@@ -242,6 +263,9 @@
   authors: Keigo Kimura, Jiaqi Bao, Mineichi Kudo and **Lu Sun**
   venue: in Proceedings of the joint IAPR International Workshops on Structural and Syntactic Pattern Recognition
     and Statistical Techniques in Pattern Recognition (S+SSPR 2022), 203-212, 2022, Montreal, Canada.
+  links:
+  - label: DOI
+    url: https://doi.org/10.1007/978-3-031-23028-8_21
 - id: multi-label-classification-by-polytree-augmented-classifier-chains-with-label-dependent-features
   type: journal
   year: 2019
@@ -258,6 +282,9 @@
   authors: '**Lu Sun**, Canh Hao Nguyen, Hiroshi Mamitsuka'
   venue: in Proceedings of the 28th International Joint Conference on Artificial Intelligence (IJCAI 2019), 3499-3505,
     2019, Macao, China.
+  links:
+  - label: DOI
+    url: https://doi.org/10.24963/ijcai.2019/485
 - id: multiplicative-sparse-feature-decomposition-for-efficient-multi-view-multi-task-learning
   type: conference
   year: 2019
@@ -265,6 +292,9 @@
   authors: '**Lu Sun**, Canh Hao Nguyen, Hiroshi Mamitsuka'
   venue: in Proceedings of the 28th International Joint Conference on Artificial Intelligence (IJCAI 2019), 3506-3512,
     2019, Macao, China.
+  links:
+  - label: DOI
+    url: https://doi.org/10.24963/ijcai.2019/486
 - id: optimization-of-classifier-chains-via-conditional-likelihood-maximization
   type: journal
   year: 2018
@@ -289,6 +319,9 @@
   title: 'MLC Toolbox: A MATLAB/OCTAVE Library for Multi-Label Classification'
   authors: Keigo Kimura, **Lu Sun** and Mineichi Kudo
   venue: CoRR abs/1704.02592, 2017. (preprinted in arXiv)
+  links:
+  - label: arXiv
+    url: https://arxiv.org/abs/1704.02592
 - id: multi-label-classification-with-meta-label-specific-features
   type: conference
   year: 2016
@@ -296,6 +329,9 @@
   authors: '**Lu Sun**, Mineichi Kudo and Keigo Kimura'
   venue: in Proceedings of the 23rd International Conference on Pattern Recognition (ICPR 2016), 1612-1617, 2016,
     Cancun, Mexico.
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/ICPR.2016.7899867
 - id: fast-random-k-labelsets-for-large-scale-multi-label-classification
   type: conference
   year: 2016
@@ -303,6 +339,9 @@
   authors: Keigo Kimura, Mineichi Kudo, **Lu Sun** and Sadamori Koujaku
   venue: in Proceedings of the 23rd International Conference on Pattern Recognition (ICPR 2016), 438-443, 2016,
     Cancun, Mexico.
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/ICPR.2016.7899673
 - id: locality-in-multi-label-classification-problems
   type: conference
   year: 2016
@@ -310,6 +349,9 @@
   authors: Batzaya Norov-Erdene, Mineichi Kudo, **Lu Sun** and Keigo Kimura
   venue: in Proceedings of the 23rd International Conference on Pattern Recognition (ICPR 2016), 2319-2324, 2016,
     Cancun, Mexico.
+  links:
+  - label: DOI
+    url: https://doi.org/10.1109/ICPR.2016.7899982
 - id: simultaneous-nonlinear-label-instance-embedding-for-multi-label-classification
   type: conference
   year: 2016
@@ -317,6 +359,9 @@
   authors: Keigo Kimura, Mineichi Kudo, **Lu Sun**
   venue: in Proceedings of the joint IAPR International Workshops on Structural and Syntactic Pattern Recognition
     and Statistical Techniques in Pattern Recognition (S+SSPR 2016), 15-25, 2016, Merida, Mexico.
+  links:
+  - label: DOI
+    url: https://doi.org/10.1007/978-3-319-49055-7_2
 - id: a-scalable-clustering-based-local-multi-label-classification-method
   type: conference
   year: 2016
@@ -324,6 +369,9 @@
   authors: '**Lu Sun**, Mineichi Kudo and Keigo Kimura'
   venue: in Proceedings of the 22nd European Conference on Artificial Intelligence (ECAI 2016), 261-268, 2016, The
     Hague, Netherlands.
+  links:
+  - label: DOI
+    url: https://doi.org/10.3233/978-1-61499-672-9-261
 - id: novel-fast-license-plate-location-method-based-on-hierarchical-strategy
   type: journal
   year: 2015
@@ -341,6 +389,9 @@
   venue: 'in Proceedings of the 21st International Conference on Parallel & Distributed Processing Techniques &
     Applications: Workshop on Mathematical Modeling and Problem Solving (PDPTA 2015), 250-255, 2015, Las Vegas,
     USA.'
+  links:
+  - label: PDF
+    url: https://worldcomp-proceedings.com/proc/p2015/PDP7078.pdf
 - id: polytree-augmented-classifier-chains-for-multi-label-classification
   type: conference
   year: 2015
@@ -348,3 +399,6 @@
   authors: '**Lu Sun** and Mineichi Kudo'
   venue: in Proceedings of the 24th International Joint Conference of Artificial Intelligence (IJCAI 2015), 3834-3840,
     2015, Buenos Aires, Argentina.
+  links:
+  - label: Paper
+    url: https://ijcai.org/proceedings/2015/539

@@ -4,11 +4,11 @@
 
 Edit `_data/publications.yml`. Each record has a stable `id`, `type` (`journal`, `conference`, or `preprint`), bibliographic `year`, `title`, `authors` (Markdown), and `venue`. Optional fields are `status` and `links` (each has `label` and `url`). Preserve author order and only add verified publication details. Keep accepted work explicitly marked until the final proceedings are available.
 
-The publication page renders every record as HTML. JavaScript only adds local filtering. Research selections reference data IDs, so titles and years need updating in one place. When adding a selected paper, use its exact ID in `_pages/research.md`. Keep IDs stable because homepage links and external bookmarks may use them.
+The publication page is a plain, year-grouped HTML list without counts or filtering controls. Research selections reference data IDs, so titles and years need updating in one place. When adding a selected paper, use its exact ID in `_pages/research.md`. Keep IDs stable because existing links and external bookmarks may use them. Prefer verified DOI or paper-specific publisher/proceedings URLs; do not guess identifiers or substitute a generic conference homepage for an unavailable paper.
 
 ## Academic profile
 
-- Home and news: `_pages/about.md`
+- Home: `_pages/about.md` (concise academic biography and contact details; no cards, buttons or news block)
 - Appointments, education and service: `_pages/cv.md`
 - Courses: `_pages/teaching.md`
 - Historical ShanghaiTech alumni: `_pages/member.md`
@@ -23,7 +23,7 @@ Alumni destinations describe positions taken after leaving the group. Confirm na
 
 Custom styles are in `assets/css/custom.css`; avoid editing generated `main.css`. Navigation and profile source scripts are in `assets/js/plugins/jquery.greedy-navigation.js` and `assets/js/_main.js`. Regenerate `assets/js/main.min.js` after editing those source files, preserving the original script input order defined in `package.json`.
 
-Publication filtering is a separate dependency-free script: `assets/js/publications.js`. Its conditional include uses `publications_filter: true` in page front matter. Test search, combined filters, reset, no matches, and reading without JavaScript.
+Keep the visual style restrained: plain text, clear headings, ordinary links and whitespace. Publication reading does not require JavaScript. Use textual acceptance status rather than colored badges.
 
 MathJax is opt-in with `math: true` front matter. Analytics is disabled because no tracking ID is configured. Template posts, sample papers/PDFs, demo portfolio pages and template policy text are excluded from publication in `_config.yml`. The old `/publications/` address redirects to `/publication/`.
 
@@ -31,6 +31,6 @@ MathJax is opt-in with `math: true` front matter. Analytics is disabled because 
 
 1. Check YAML, stable publication IDs, author order, dates and resource URLs.
 2. Run `git diff --check` and syntax-check changed JavaScript.
-3. Verify desktop and narrow-screen navigation, keyboard focus and publication filtering.
+3. Verify desktop and narrow-screen navigation, keyboard focus, publication links and stable anchors.
 4. Update asset revision query strings when CSS or JavaScript changes.
 5. Confirm the GitHub Pages Jekyll build and deployment succeed, then inspect the live pages.
