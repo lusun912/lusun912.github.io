@@ -49,6 +49,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .photo-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; margin: 1.25rem 0; }
 .photo-gallery figure { min-width: 0; margin: 0; }
 .photo-gallery .photo-wide { grid-column: 1 / -1; }
+.photo-gallery figure > a, .photo-gallery picture { display: block; width: 100%; }
 .photo-gallery img { display: block; width: 100%; height: auto; border-radius: 5px; }
 .photo-gallery figcaption { margin-top: .6rem; color: #526373; font-size: .78em; line-height: 1.65; }
 @media (max-width: 924px) {
