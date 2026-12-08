@@ -2,60 +2,60 @@
 layout: archive
 title: "Publications"
 permalink: /publication/
+excerpt: "Publications by Lu Sun on model compression, efficient large language models, interpretable learning, and multi-task learning."
 author_profile: true
+publications_filter: true
+last_modified_at: 2026-12-08
 redirect_from:
   - /publication
 ---
 
-**Peer-Reviewed Journal Papers** <br />
+{% assign publication_years = site.data.publications | group_by: "year" | sort: "name" | reverse %}
+{% assign journal_papers = site.data.publications | where: "type", "journal" %}
+{% assign conference_papers = site.data.publications | where: "type", "conference" %}
+{% assign preprints = site.data.publications | where: "type", "preprint" %}
 
-* Luhuan Fei, Weijia Lin, Jiankun Wang, **Lu Sun**, Mineichi Kudo and Keigo Kimura, Multi-View Multi-Label Personalized Classification via Generalized Exclusive Sparse Tensor Factorization. Knowledge and Information Systems, 67(9): 8023-8057, 2025. DOI: [10.1007/s10115-025-02449-8](https://doi.org/10.1007/s10115-025-02449-8) <br />
-* Luhuan Fei, Xinyi Wang, Jiankun Wang, **Lu Sun** and Yuyao Zhang, Multi-Level Sparse Network Lasso: Locally Sparse Learning with Flexible Sample Clusters. Neurocomputing, 635: 129898, 2025. DOI: [10.1016/j.neucom.2025.129898](https://doi.org/10.1016/j.neucom.2025.129898) <br />
-* Zhan-Wang Mao, **Lu Sun** and Youlong Wu, Robust Multi-View Subspace Clustering with Missing Data by Aligning Nonlinear Manifolds, Pattern Recognition, 161: 111280, 2025. DOI: [10.1016/j.patcog.2024.111280](https://doi.org/10.1016/j.patcog.2024.111280) <br />
-* Jiankun Wang, Luhuan Fei and **Lu Sun**, Multi-level network Lasso for multi-task personalized learning, Pattern Recognition, 161: 111213, 2025. DOI: [10.1016/j.patcog.2024.111213](https://doi.org/10.1016/j.patcog.2024.111213) <br />
-* Jiaqi Bao, Mineichi Kudo, Keigo Kimura and **Lu Sun**, Redirected Transfer Learning for Robust Multi-Layer Subspace Learning, Pattern Analysis and Applications, 27:25, 2024. DOI: [10.1007/s10044-024-01233-8](https://doi.org/10.1007/s10044-024-01233-8) <br />
-* Jiaqi Bao, Mineichi Kudo, Keigo Kimura and **Lu Sun**, "Robust embedding regression for semi-supervised learning", Pattern Recognition, 145: 109894, 2024. DOI: [10.1016/j.patcog.2023.109894](https://doi.org/10.1016/j.patcog.2023.109894) <br />
-* **Lu Sun** and Mineichi Kudo, "Multi-Label Classification by Polytree-Augmented Classifier Chains with Label-Dependent Features", Pattern Analysis and Applications, 22(3), 1029-1049, 2019. DOI: [10.1007/s10044-018-0711-6](https://doi.org/10.1007/s10044-018-0711-6) <br />
-* **Lu Sun** and Mineichi Kudo, "Optimization of Classifier Chains via Conditional Likelihood Maximization", Pattern Recognition, 74: 503-517, 2018. DOI: [10.1016/j.patcog.2017.09.034](https://doi.org/10.1016/j.patcog.2017.09.034) <br />
-* **Lu Sun**, Mineichi Kudo and Keigo Kimura, "READER: Robust Semi-Supervised Multi-Label Dimension Reduction", IEICE Transactions on Information and Systems, E100-D(10): 2597-2604, 2017. DOI: [10.1587/transinf.2017EDP7184](https://doi.org/10.1587/transinf.2017EDP7184) <br />
-* Jipeng Huang, **Lu Sun**, Shuang Qiao and Jianing Sun, "Novel Fast License Plate Location Method Based on Hierarchical Strategy", Journal of Jilin University, 45(2): 639-644, 2015. (in Chinese) DOI: [10.13229/j.cnki.jdxbgxb201502045](https://doi.org/10.13229/j.cnki.jdxbgxb201502045) <br />
-<!--- * **Lu Sun** and Shuang Qiao, "A Novel Method for Fast License Plate Location under Complex Environments", Journal of Northeast Normal University, 45(2): 96-100, 2013. (in Chinese) <br />
--->
+<p>Research on efficient and interpretable machine learning. Browse by publication year, or search by title, author, or venue.</p>
+<p class="publication-summary">{{ journal_papers.size }} journal papers · {{ conference_papers.size }} conference papers (including accepted papers) · {{ preprints.size }} preprint</p>
 
-**Peer-Reviewed Conference Papers** <br />
+<form id="publication-filters" class="publication-controls" role="search" aria-label="Filter publications" hidden>
+  <div class="publication-control publication-control--search">
+    <label for="publication-search">Search publications</label>
+    <input id="publication-search" type="search" placeholder="Title, author, or venue" autocomplete="off" aria-controls="publication-results">
+  </div>
+  <div class="publication-control">
+    <label for="publication-year">Year</label>
+    <select id="publication-year" aria-controls="publication-results">
+      <option value="">All years</option>
+      {% for group in publication_years %}<option value="{{ group.name }}">{{ group.name }}</option>{% endfor %}
+    </select>
+  </div>
+  <div class="publication-control">
+    <label for="publication-type">Type</label>
+    <select id="publication-type" aria-controls="publication-results">
+      <option value="">All types</option>
+      <option value="conference">Conference</option>
+      <option value="journal">Journal</option>
+      <option value="preprint">Preprint</option>
+    </select>
+  </div>
+  <button type="button" id="publication-reset" class="publication-reset">Clear filters</button>
+</form>
 
-* **Lu Sun**, Motoki Shiga and Jun Sakuma, "One Generator, Any Budget: Conditional Architecture Generation for One-Shot LLM Compression", the 41st AAAI Conference on Artificial Intelligence (AAAI 2027), 2027, Montreal, Canada. (Accepted) <br />
-* **Lu Sun** and Motoki Shiga, "Factor-Prune: Structured Hessians Bridge Efficient and Optimal One-Shot LLM Pruning", the 41st AAAI Conference on Artificial Intelligence (AAAI 2027), 2027, Montreal, Canada. (Accepted) <br />
-* Rui Wen, **Lu Sun**, Jiayang Liu, Zesheng Xu, Tianshuo Cong, and Zheng Li, "The Benchmark Illusion: Pruned LLMs Can Pass Multiple Choice but Fail to Answer", in Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026), 52565-52575, 2026, Budapest, Hungary. DOI: [10.18653/2026.emnlp-main.2313](https://doi.org/10.18653/2026.emnlp-main.2313) <br />
-* **Lu Sun**, Jiayang Liu and Rui Wen, "GRES: Correlation-Aware One-Shot Pruning of LLMs across Granularities", in Proceedings of the IEEE International Conference on Data Mining (ICDM 2026), 2026, Shenyang, China. [Conference program](https://icdm2026.neu.edu.cn/DetailedSessions/list.htm) <br />
-* **Lu Sun**, Rui Wen, Jiayang Liu and Jun Sakuma, "Input-Adaptive Depth Routing in Pretrained Large Language Models with Mixture of Layers", in Proceedings of the IEEE International Conference on Data Mining (ICDM 2026), 2026, Shenyang, China. [Conference program](https://icdm2026.neu.edu.cn/DetailedSessions/list.htm) <br />
-* **Lu Sun** and Jun Sakuma, "Learning Local Feature Masks with Variational Information Bottleneck", in Proceedings of the 35th International Joint Conference on Artificial Intelligence (IJCAI-ECAI 2026), 4867-4875, 2026, Bremen, Germany. DOI: [10.24963/ijcai.2026/542](https://doi.org/10.24963/ijcai.2026/542) <br />
-* **Lu Sun** and Jun Sakuma, "Learning Semi-Structured Sparsity for LLMs via Shared and Context-Aware Hypernetwork", in Proceedings of The 14th International Conference on Learning Representations (ICLR 2026), 2026, Rio de Janeiro, Brazil. [Proceedings](https://proceedings.iclr.cc/paper_files/paper/2026/hash/c615f9e5ad3b90ad58af2cc529bc1528-Abstract-Conference.html) <br />
-* Ke Bian, **Lu Sun** and Dengji Zhao, "Learning Compact Neural Networks via Generalized Structured Sparsity", in Proceedings of the 27th European Conference on Artificial Intelligence (ECAI 2024), 2605-2612, 2024, Santiago de Compostela, Spain. DOI: [10.3233/FAIA240791](https://doi.org/10.3233/FAIA240791) <br />
-* Tianxiao Cao, **Lu Sun**, Canh Hao Nguyen and Hiroshi Mamitsuka, "Learning Low-Rank Tensor Cores with Probabilistic ℓ0-Regularized Rank Selection for Model Compression", in Proceedings of the 33rd International Joint Conference on Artificial Intelligence (IJCAI 2024), 3780-3788, 2024, Jeju, Korea. DOI: [10.24963/ijcai.2024/418](https://doi.org/10.24963/ijcai.2024/418) <br />
-* Jiahui Xu, **Lu Sun** and Dengji Zhao, "MoME: Mixture-of-Masked-Experts for Efficient Multi-Task Recommendation", in Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR 2024), 2527-2531, 2024, Washington D.C., USA. <br />
-* Haruhi Mizuguchi, Keigo Kimura, Mineichi Kudo and **Lu Sun**, "Partial Multi-label Learning with a Few Accurately Labeled Data", in PRICAI 2023: Trends in Artificial Intelligence, Lecture Notes in Computer Science, 14326: 79-90, 2024. DOI: [10.1007/978-981-99-7022-3_7](https://doi.org/10.1007/978-981-99-7022-3_7) <br />
-* Zhiwei Li, Zijian Yang, **Lu Sun**, Mineichi Kudo and Keigo Kimura, "Incomplete Multi-View Weak-Label Learning with Noisy Features and Imbalanced Labels", in PRICAI 2023: Trends in Artificial Intelligence, Lecture Notes in Computer Science, 14326: 124-130, 2024. DOI: [10.1007/978-981-99-7022-3_12](https://doi.org/10.1007/978-981-99-7022-3_12) <br />
-* Weijia Lin, Jiankun Wang, **Lu Sun**, Mineichi Kudo and Keigo Kimura, "Multi-Label Personalized Classification via Exclusive Sparse Tensor Factorization", in Proceedings of the 23rd IEEE International Conference on Data Mining (ICDM 2023), 398-407, 2023, Shanghai, China. <br />
-* Luhuan Fei, **Lu Sun**, Mineichi Kudo and Keigo Kimura, "Structured Sparse Multi-Task Learning with Generalized Group Lasso", in Proceedings of the 26th European Conference on Artificial Intelligence (ECAI 2023), 692-699, 2023, Krakow, Poland. DOI: [10.3233/FAIA230333](https://doi.org/10.3233/FAIA230333) <br />
-* Xinyi Wang, **Lu Sun**, Canh Hao Nguyen and Hiroshi Mamitsuka, "Multiplicative Sparse Tensor Factorization for Multi-View Multi-Task Learning", in Proceedings of the 26th European Conference on Artificial Intelligence (ECAI 2023), 2560-2567, 2023, Krakow, Poland. DOI: [10.3233/FAIA230561](https://doi.org/10.3233/FAIA230561) <br />
-* Jiachun Jin, Jiankun Wang, **Lu Sun**, Jie Zheng and Mineichi Kudo, "Grouped Multi-Task Learning with Hidden Tasks Enhancement", in Proceedings of the 26th European Conference on Artificial Intelligence (ECAI 2023), 1164-1171, 2023, Krakow, Poland. DOI: [10.3233/FAIA230392](https://doi.org/10.3233/FAIA230392) <br />
-* Zijian Yang, Zhiwei Li and **Lu Sun**, "Generalized Discriminative Deep Non-Negative Matrix Factorization Based on Latent Feature and Basis Learning", in Proceedings of the 32nd International Joint Conference on Artificial Intelligence (IJCAI 2023), 4486-4494, 2023, Macao, China. <br />
-* Songjie Xie, Youlong Wu, Kewen Liao, Lu Chen, Chengfei Liu, Haifeng Shen, MingJian Tang, **Lu Sun**, "Fed-SC: One-Shot Federated Subspace Clustering over High-Dimensional Data", in Proceedings of the 39th IEEE International Conference on Data Engineering (ICDE 2023), 2905-2918, 2023, Anaheim, California, USA. <br />
-* Jiankun Wang and **Lu Sun**, "Multi-Task Personalized Learning with Sparse Network Lasso", in Proceedings of the 31st International Joint Conference on Artificial Intelligence (IJCAI 2022), 3516-3522, 2022, Vienna, Austria. <br />
-* Mineichi Kudo, Keigo Kimura, Shumpei Morishita and **Lu Sun**, "Efficient Leave-One-Out Evaluation of Kernelized Implicit Mappings", in Proceedings of the joint IAPR International Workshops on Structural and Syntactic Pattern Recognition and Statistical Techniques in Pattern Recognition (S+SSPR 2022), 223-232, 2022, Montreal, Canada. <br />
-* Shumpei Morishita, Mineichi Kudo, Keigo Kimura and **Lu Sun**, "Realization of Autoencoders by Kernel Methods", in Proceedings of the joint IAPR International Workshops on Structural and Syntactic Pattern Recognition and Statistical Techniques in Pattern Recognition (S+SSPR 2022), 1-10, 2022, Montreal, Canada. <br />
-* Keigo Kimura, Jiaqi Bao, Mineichi Kudo and **Lu Sun**, "Retargeted Regression Methods for Multi-Label Learning", in Proceedings of the joint IAPR International Workshops on Structural and Syntactic Pattern Recognition and Statistical Techniques in Pattern Recognition (S+SSPR 2022), 203-212, 2022, Montreal, Canada. <br />
-* **Lu Sun**, Canh Hao Nguyen, Hiroshi Mamitsuka, "Fast and Robust Multi-View Multi-Task Learning via Group Sparsity", in Proceedings of the 28th International Joint Conference on Artificial Intelligence (IJCAI 2019), 3499-3505, 2019, Macao, China. <br />
-* **Lu Sun**, Canh Hao Nguyen, Hiroshi Mamitsuka, "Multiplicative Sparse Feature Decomposition for Efficient Multi-View Multi-Task Learning", in Proceedings of the 28th International Joint Conference on Artificial Intelligence (IJCAI 2019), 3506-3512, 2019, Macao, China. <br />
-* **Lu Sun**, Mineichi Kudo and Keigo Kimura, "Multi-Label Classification with Meta-Label-Specific Features", in Proceedings of the 23rd International Conference on Pattern Recognition (ICPR 2016), 1612-1617, 2016, Cancun, Mexico. <br />
-* Keigo Kimura, Mineichi Kudo, **Lu Sun** and Sadamori Koujaku, "Fast Random k-labelsets for Large-Scale Multi-Label Classification", in Proceedings of the 23rd International Conference on Pattern Recognition (ICPR 2016), 438-443, 2016, Cancun, Mexico. <br />
-* Batzaya Norov-Erdene, Mineichi Kudo, **Lu Sun** and Keigo Kimura, "Locality in Multi-Label Classification Problems", in Proceedings of the 23rd International Conference on Pattern Recognition (ICPR 2016), 2319-2324, 2016, Cancun, Mexico. <br />
-* Keigo Kimura, Mineichi Kudo, **Lu Sun**, "Simultaneous Nonlinear Label-Instance Embedding for Multi-label Classification", in Proceedings of the joint IAPR International Workshops on Structural and Syntactic Pattern Recognition and Statistical Techniques in Pattern Recognition (S+SSPR 2016), 15-25, 2016, Merida, Mexico. <br />
-* **Lu Sun**, Mineichi Kudo and Keigo Kimura, "A Scalable Clustering-Based Local Multi-Label Classification Method", in Proceedings of the 22nd European Conference on Artificial Intelligence (ECAI 2016), 261-268, 2016, The Hague, Netherlands. <br />
-* Keigo Kimura, Mineichi Kudo and **Lu Sun**, "Dimension Reduction Using Nonnegative Matrix Tri-Factorization in Multi-label Classification", in Proceedings of the 21st International Conference on Parallel & Distributed Processing Techniques & Applications: Workshop on Mathematical Modeling and Problem Solving (PDPTA 2015), 250-255, 2015, Las Vegas, USA. <br />
-* **Lu Sun** and Mineichi Kudo, "Polytree-Augmented Classifier Chains for Multi-Label Classification", in Proceedings of the 24th International Joint Conference of Artificial Intelligence (IJCAI 2015), 3834-3840, 2015, Buenos Aires, Argentina. <br />
+<p id="publication-count" class="publication-summary" role="status" aria-live="polite" aria-atomic="true" hidden></p>
+<p id="publication-empty" class="publication-empty" hidden>No publications match these filters. Try another search or clear the filters.</p>
 
-**Pre-Prints** <br />
+<div id="publication-results">
+  {% for group in publication_years %}
+  <section class="publication-year" data-publication-year="{{ group.name }}" aria-labelledby="year-{{ group.name }}">
+    <h2 id="year-{{ group.name }}">{{ group.name }}</h2>
+    <div class="publication-list">
+      {% for paper in group.items %}
+        {% include publication-entry.html paper=paper %}
+      {% endfor %}
+    </div>
+  </section>
+  {% endfor %}
+</div>
 
-* Keigo Kimura, **Lu Sun** and Mineichi Kudo, "MLC Toolbox: A MATLAB/OCTAVE Library for Multi-Label Classification", CoRR abs/1704.02592, 2017. (preprinted in arXiv)
+<p class="publication-note">Years follow the bibliographic publication year. For example, the PRICAI 2023 proceedings volumes were published in 2024. Accepted papers are marked explicitly.</p>

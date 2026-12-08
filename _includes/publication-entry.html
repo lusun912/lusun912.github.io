@@ -1,0 +1,16 @@
+{% assign paper = include.paper %}
+<article class="publication-item" id="{{ paper.id }}" data-year="{{ paper.year }}" data-type="{{ paper.type }}" aria-labelledby="title-{{ paper.id }}">
+  <div class="publication-labels">
+    <span class="publication-type">{% case paper.type %}{% when 'journal' %}Journal{% when 'conference' %}Conference{% when 'preprint' %}Preprint{% endcase %}</span>
+    {% if paper.status %}<span class="publication-status">{{ paper.status | escape }}</span>{% endif %}
+  </div>
+  <h3 class="publication-title" id="title-{{ paper.id }}">{{ paper.title | escape }}</h3>
+  <p class="publication-authors">{{ paper.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+  <p class="publication-venue">{{ paper.venue | escape }}</p>
+  <div class="publication-links">
+    {% for link in paper.links %}
+    <a href="{{ link.url | escape }}"{% if link.label == 'DOI' %} aria-label="DOI for {{ paper.title | escape }}"{% endif %}>{{ link.label | escape }}</a>
+    {% endfor %}
+    <a class="publication-permalink" href="{{ '/publication/' | relative_url }}#{{ paper.id }}" aria-label="Permanent link to {{ paper.title | escape }}">Permalink</a>
+  </div>
+</article>

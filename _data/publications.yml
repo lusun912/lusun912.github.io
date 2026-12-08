@@ -1,0 +1,350 @@
+# Publication records. Preserve author order and use the bibliographic publication year.
+- id: one-generator-any-budget
+  type: conference
+  year: 2027
+  title: 'One Generator, Any Budget: Conditional Architecture Generation for One-Shot LLM Compression'
+  authors: '**Lu Sun**, Motoki Shiga and Jun Sakuma'
+  venue: the 41st AAAI Conference on Artificial Intelligence (AAAI 2027), 2027, Montreal, Canada.
+  status: Accepted
+- id: factor-prune
+  type: conference
+  year: 2027
+  title: 'Factor-Prune: Structured Hessians Bridge Efficient and Optimal One-Shot LLM Pruning'
+  authors: '**Lu Sun** and Motoki Shiga'
+  venue: the 41st AAAI Conference on Artificial Intelligence (AAAI 2027), 2027, Montreal, Canada.
+  status: Accepted
+- id: benchmark-illusion
+  type: conference
+  year: 2026
+  title: 'The Benchmark Illusion: Pruned LLMs Can Pass Multiple Choice but Fail to Answer'
+  authors: Rui Wen, **Lu Sun**, Jiayang Liu, Zesheng Xu, Tianshuo Cong, and Zheng Li
+  venue: in Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026),
+    52565-52575, 2026, Budapest, Hungary.
+  links:
+  - label: DOI
+    url: https://doi.org/10.18653/2026.emnlp-main.2313
+- id: gres
+  type: conference
+  year: 2026
+  title: 'GRES: Correlation-Aware One-Shot Pruning of LLMs across Granularities'
+  authors: '**Lu Sun**, Jiayang Liu and Rui Wen'
+  venue: in Proceedings of the IEEE International Conference on Data Mining (ICDM 2026), 2026, Shenyang, China.
+  links:
+  - label: Conference program
+    url: https://icdm2026.neu.edu.cn/DetailedSessions/list.htm
+- id: mixture-of-layers
+  type: conference
+  year: 2026
+  title: Input-Adaptive Depth Routing in Pretrained Large Language Models with Mixture of Layers
+  authors: '**Lu Sun**, Rui Wen, Jiayang Liu and Jun Sakuma'
+  venue: in Proceedings of the IEEE International Conference on Data Mining (ICDM 2026), 2026, Shenyang, China.
+  links:
+  - label: Conference program
+    url: https://icdm2026.neu.edu.cn/DetailedSessions/list.htm
+- id: local-feature-masks
+  type: conference
+  year: 2026
+  title: Learning Local Feature Masks with Variational Information Bottleneck
+  authors: '**Lu Sun** and Jun Sakuma'
+  venue: in Proceedings of the 35th International Joint Conference on Artificial Intelligence (IJCAI-ECAI 2026),
+    4867-4875, 2026, Bremen, Germany.
+  links:
+  - label: DOI
+    url: https://doi.org/10.24963/ijcai.2026/542
+- id: hyperprune
+  type: conference
+  year: 2026
+  title: Learning Semi-Structured Sparsity for LLMs via Shared and Context-Aware Hypernetwork
+  authors: '**Lu Sun** and Jun Sakuma'
+  venue: in Proceedings of The 14th International Conference on Learning Representations (ICLR 2026), 2026, Rio
+    de Janeiro, Brazil.
+  links:
+  - label: Proceedings
+    url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/c615f9e5ad3b90ad58af2cc529bc1528-Abstract-Conference.html
+  - label: Code (demo)
+    url: https://github.com/futuresun912/HyperPrune
+- id: generalized-exclusive-sparse-tensor
+  type: journal
+  year: 2025
+  title: Multi-View Multi-Label Personalized Classification via Generalized Exclusive Sparse Tensor Factorization
+  authors: Luhuan Fei, Weijia Lin, Jiankun Wang, **Lu Sun**, Mineichi Kudo and Keigo Kimura
+  venue: 'Knowledge and Information Systems, 67(9): 8023-8057, 2025.'
+  links:
+  - label: DOI
+    url: https://doi.org/10.1007/s10115-025-02449-8
+- id: multi-level-sparse-network-lasso-locally-sparse-learning-with-flexible-sample-clusters
+  type: journal
+  year: 2025
+  title: 'Multi-Level Sparse Network Lasso: Locally Sparse Learning with Flexible Sample Clusters'
+  authors: Luhuan Fei, Xinyi Wang, Jiankun Wang, **Lu Sun** and Yuyao Zhang
+  venue: 'Neurocomputing, 635: 129898, 2025.'
+  links:
+  - label: DOI
+    url: https://doi.org/10.1016/j.neucom.2025.129898
+- id: robust-multi-view-subspace-clustering-with-missing-data-by-aligning-nonlinear-manifolds
+  type: journal
+  year: 2025
+  title: Robust Multi-View Subspace Clustering with Missing Data by Aligning Nonlinear Manifolds
+  authors: Zhan-Wang Mao, **Lu Sun** and Youlong Wu
+  venue: 'Pattern Recognition, 161: 111280, 2025.'
+  links:
+  - label: DOI
+    url: https://doi.org/10.1016/j.patcog.2024.111280
+- id: multi-level-network-lasso
+  type: journal
+  year: 2025
+  title: Multi-level network Lasso for multi-task personalized learning
+  authors: Jiankun Wang, Luhuan Fei and **Lu Sun**
+  venue: 'Pattern Recognition, 161: 111213, 2025.'
+  links:
+  - label: DOI
+    url: https://doi.org/10.1016/j.patcog.2024.111213
+- id: redirected-transfer-learning-for-robust-multi-layer-subspace-learning
+  type: journal
+  year: 2024
+  title: Redirected Transfer Learning for Robust Multi-Layer Subspace Learning
+  authors: Jiaqi Bao, Mineichi Kudo, Keigo Kimura and **Lu Sun**
+  venue: Pattern Analysis and Applications, 27:25, 2024.
+  links:
+  - label: DOI
+    url: https://doi.org/10.1007/s10044-024-01233-8
+- id: robust-embedding-regression-for-semi-supervised-learning
+  type: journal
+  year: 2024
+  title: Robust embedding regression for semi-supervised learning
+  authors: Jiaqi Bao, Mineichi Kudo, Keigo Kimura and **Lu Sun**
+  venue: 'Pattern Recognition, 145: 109894, 2024.'
+  links:
+  - label: DOI
+    url: https://doi.org/10.1016/j.patcog.2023.109894
+- id: generalized-structured-sparsity
+  type: conference
+  year: 2024
+  title: Learning Compact Neural Networks via Generalized Structured Sparsity
+  authors: Ke Bian, **Lu Sun** and Dengji Zhao
+  venue: in Proceedings of the 27th European Conference on Artificial Intelligence (ECAI 2024), 2605-2612, 2024,
+    Santiago de Compostela, Spain.
+  links:
+  - label: DOI
+    url: https://doi.org/10.3233/FAIA240791
+- id: low-rank-tensor-cores
+  type: conference
+  year: 2024
+  title: Learning Low-Rank Tensor Cores with Probabilistic ℓ0-Regularized Rank Selection for Model Compression
+  authors: Tianxiao Cao, **Lu Sun**, Canh Hao Nguyen and Hiroshi Mamitsuka
+  venue: in Proceedings of the 33rd International Joint Conference on Artificial Intelligence (IJCAI 2024), 3780-3788,
+    2024, Jeju, Korea.
+  links:
+  - label: DOI
+    url: https://doi.org/10.24963/ijcai.2024/418
+- id: mome-mixture-of-masked-experts-for-efficient-multi-task-recommendation
+  type: conference
+  year: 2024
+  title: 'MoME: Mixture-of-Masked-Experts for Efficient Multi-Task Recommendation'
+  authors: Jiahui Xu, **Lu Sun** and Dengji Zhao
+  venue: in Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information
+    Retrieval (SIGIR 2024), 2527-2531, 2024, Washington D.C., USA.
+- id: partial-multi-label-learning-with-a-few-accurately-labeled-data
+  type: conference
+  year: 2024
+  title: Partial Multi-label Learning with a Few Accurately Labeled Data
+  authors: Haruhi Mizuguchi, Keigo Kimura, Mineichi Kudo and **Lu Sun**
+  venue: 'in PRICAI 2023: Trends in Artificial Intelligence, Lecture Notes in Computer Science, 14326: 79-90, 2024.'
+  links:
+  - label: DOI
+    url: https://doi.org/10.1007/978-981-99-7022-3_7
+- id: incomplete-multi-view-weak-label-learning-with-noisy-features-and-imbalanced-labels
+  type: conference
+  year: 2024
+  title: Incomplete Multi-View Weak-Label Learning with Noisy Features and Imbalanced Labels
+  authors: Zhiwei Li, Zijian Yang, **Lu Sun**, Mineichi Kudo and Keigo Kimura
+  venue: 'in PRICAI 2023: Trends in Artificial Intelligence, Lecture Notes in Computer Science, 14326: 124-130,
+    2024.'
+  links:
+  - label: DOI
+    url: https://doi.org/10.1007/978-981-99-7022-3_12
+- id: exclusive-sparse-tensor
+  type: conference
+  year: 2023
+  title: Multi-Label Personalized Classification via Exclusive Sparse Tensor Factorization
+  authors: Weijia Lin, Jiankun Wang, **Lu Sun**, Mineichi Kudo and Keigo Kimura
+  venue: in Proceedings of the 23rd IEEE International Conference on Data Mining (ICDM 2023), 398-407, 2023, Shanghai,
+    China.
+- id: structured-sparse-multi-task-learning-with-generalized-group-lasso
+  type: conference
+  year: 2023
+  title: Structured Sparse Multi-Task Learning with Generalized Group Lasso
+  authors: Luhuan Fei, **Lu Sun**, Mineichi Kudo and Keigo Kimura
+  venue: in Proceedings of the 26th European Conference on Artificial Intelligence (ECAI 2023), 692-699, 2023, Krakow,
+    Poland.
+  links:
+  - label: DOI
+    url: https://doi.org/10.3233/FAIA230333
+- id: multiplicative-sparse-tensor-factorization-for-multi-view-multi-task-learning
+  type: conference
+  year: 2023
+  title: Multiplicative Sparse Tensor Factorization for Multi-View Multi-Task Learning
+  authors: Xinyi Wang, **Lu Sun**, Canh Hao Nguyen and Hiroshi Mamitsuka
+  venue: in Proceedings of the 26th European Conference on Artificial Intelligence (ECAI 2023), 2560-2567, 2023,
+    Krakow, Poland.
+  links:
+  - label: DOI
+    url: https://doi.org/10.3233/FAIA230561
+- id: grouped-multi-task-learning-with-hidden-tasks-enhancement
+  type: conference
+  year: 2023
+  title: Grouped Multi-Task Learning with Hidden Tasks Enhancement
+  authors: Jiachun Jin, Jiankun Wang, **Lu Sun**, Jie Zheng and Mineichi Kudo
+  venue: in Proceedings of the 26th European Conference on Artificial Intelligence (ECAI 2023), 1164-1171, 2023,
+    Krakow, Poland.
+  links:
+  - label: DOI
+    url: https://doi.org/10.3233/FAIA230392
+- id: generalized-discriminative-deep-non-negative-matrix-factorization-based-on-latent-feature-and-basis-learning
+  type: conference
+  year: 2023
+  title: Generalized Discriminative Deep Non-Negative Matrix Factorization Based on Latent Feature and Basis Learning
+  authors: Zijian Yang, Zhiwei Li and **Lu Sun**
+  venue: in Proceedings of the 32nd International Joint Conference on Artificial Intelligence (IJCAI 2023), 4486-4494,
+    2023, Macao, China.
+- id: fed-sc-one-shot-federated-subspace-clustering-over-high-dimensional-data
+  type: conference
+  year: 2023
+  title: 'Fed-SC: One-Shot Federated Subspace Clustering over High-Dimensional Data'
+  authors: Songjie Xie, Youlong Wu, Kewen Liao, Lu Chen, Chengfei Liu, Haifeng Shen, MingJian Tang, **Lu Sun**
+  venue: in Proceedings of the 39th IEEE International Conference on Data Engineering (ICDE 2023), 2905-2918, 2023,
+    Anaheim, California, USA.
+- id: multi-task-personalized-learning-with-sparse-network-lasso
+  type: conference
+  year: 2022
+  title: Multi-Task Personalized Learning with Sparse Network Lasso
+  authors: Jiankun Wang and **Lu Sun**
+  venue: in Proceedings of the 31st International Joint Conference on Artificial Intelligence (IJCAI 2022), 3516-3522,
+    2022, Vienna, Austria.
+- id: efficient-leave-one-out-evaluation-of-kernelized-implicit-mappings
+  type: conference
+  year: 2022
+  title: Efficient Leave-One-Out Evaluation of Kernelized Implicit Mappings
+  authors: Mineichi Kudo, Keigo Kimura, Shumpei Morishita and **Lu Sun**
+  venue: in Proceedings of the joint IAPR International Workshops on Structural and Syntactic Pattern Recognition
+    and Statistical Techniques in Pattern Recognition (S+SSPR 2022), 223-232, 2022, Montreal, Canada.
+- id: realization-of-autoencoders-by-kernel-methods
+  type: conference
+  year: 2022
+  title: Realization of Autoencoders by Kernel Methods
+  authors: Shumpei Morishita, Mineichi Kudo, Keigo Kimura and **Lu Sun**
+  venue: in Proceedings of the joint IAPR International Workshops on Structural and Syntactic Pattern Recognition
+    and Statistical Techniques in Pattern Recognition (S+SSPR 2022), 1-10, 2022, Montreal, Canada.
+- id: retargeted-regression-methods-for-multi-label-learning
+  type: conference
+  year: 2022
+  title: Retargeted Regression Methods for Multi-Label Learning
+  authors: Keigo Kimura, Jiaqi Bao, Mineichi Kudo and **Lu Sun**
+  venue: in Proceedings of the joint IAPR International Workshops on Structural and Syntactic Pattern Recognition
+    and Statistical Techniques in Pattern Recognition (S+SSPR 2022), 203-212, 2022, Montreal, Canada.
+- id: multi-label-classification-by-polytree-augmented-classifier-chains-with-label-dependent-features
+  type: journal
+  year: 2019
+  title: Multi-Label Classification by Polytree-Augmented Classifier Chains with Label-Dependent Features
+  authors: '**Lu Sun** and Mineichi Kudo'
+  venue: Pattern Analysis and Applications, 22(3), 1029-1049, 2019.
+  links:
+  - label: DOI
+    url: https://doi.org/10.1007/s10044-018-0711-6
+- id: fast-and-robust-multi-view-multi-task-learning-via-group-sparsity
+  type: conference
+  year: 2019
+  title: Fast and Robust Multi-View Multi-Task Learning via Group Sparsity
+  authors: '**Lu Sun**, Canh Hao Nguyen, Hiroshi Mamitsuka'
+  venue: in Proceedings of the 28th International Joint Conference on Artificial Intelligence (IJCAI 2019), 3499-3505,
+    2019, Macao, China.
+- id: multiplicative-sparse-feature-decomposition-for-efficient-multi-view-multi-task-learning
+  type: conference
+  year: 2019
+  title: Multiplicative Sparse Feature Decomposition for Efficient Multi-View Multi-Task Learning
+  authors: '**Lu Sun**, Canh Hao Nguyen, Hiroshi Mamitsuka'
+  venue: in Proceedings of the 28th International Joint Conference on Artificial Intelligence (IJCAI 2019), 3506-3512,
+    2019, Macao, China.
+- id: optimization-of-classifier-chains-via-conditional-likelihood-maximization
+  type: journal
+  year: 2018
+  title: Optimization of Classifier Chains via Conditional Likelihood Maximization
+  authors: '**Lu Sun** and Mineichi Kudo'
+  venue: 'Pattern Recognition, 74: 503-517, 2018.'
+  links:
+  - label: DOI
+    url: https://doi.org/10.1016/j.patcog.2017.09.034
+- id: reader-robust-semi-supervised-multi-label-dimension-reduction
+  type: journal
+  year: 2017
+  title: 'READER: Robust Semi-Supervised Multi-Label Dimension Reduction'
+  authors: '**Lu Sun**, Mineichi Kudo and Keigo Kimura'
+  venue: 'IEICE Transactions on Information and Systems, E100-D(10): 2597-2604, 2017.'
+  links:
+  - label: DOI
+    url: https://doi.org/10.1587/transinf.2017EDP7184
+- id: mlc-toolbox-a-matlab-octave-library-for-multi-label-classification
+  type: preprint
+  year: 2017
+  title: 'MLC Toolbox: A MATLAB/OCTAVE Library for Multi-Label Classification'
+  authors: Keigo Kimura, **Lu Sun** and Mineichi Kudo
+  venue: CoRR abs/1704.02592, 2017. (preprinted in arXiv)
+- id: multi-label-classification-with-meta-label-specific-features
+  type: conference
+  year: 2016
+  title: Multi-Label Classification with Meta-Label-Specific Features
+  authors: '**Lu Sun**, Mineichi Kudo and Keigo Kimura'
+  venue: in Proceedings of the 23rd International Conference on Pattern Recognition (ICPR 2016), 1612-1617, 2016,
+    Cancun, Mexico.
+- id: fast-random-k-labelsets-for-large-scale-multi-label-classification
+  type: conference
+  year: 2016
+  title: Fast Random k-labelsets for Large-Scale Multi-Label Classification
+  authors: Keigo Kimura, Mineichi Kudo, **Lu Sun** and Sadamori Koujaku
+  venue: in Proceedings of the 23rd International Conference on Pattern Recognition (ICPR 2016), 438-443, 2016,
+    Cancun, Mexico.
+- id: locality-in-multi-label-classification-problems
+  type: conference
+  year: 2016
+  title: Locality in Multi-Label Classification Problems
+  authors: Batzaya Norov-Erdene, Mineichi Kudo, **Lu Sun** and Keigo Kimura
+  venue: in Proceedings of the 23rd International Conference on Pattern Recognition (ICPR 2016), 2319-2324, 2016,
+    Cancun, Mexico.
+- id: simultaneous-nonlinear-label-instance-embedding-for-multi-label-classification
+  type: conference
+  year: 2016
+  title: Simultaneous Nonlinear Label-Instance Embedding for Multi-label Classification
+  authors: Keigo Kimura, Mineichi Kudo, **Lu Sun**
+  venue: in Proceedings of the joint IAPR International Workshops on Structural and Syntactic Pattern Recognition
+    and Statistical Techniques in Pattern Recognition (S+SSPR 2016), 15-25, 2016, Merida, Mexico.
+- id: a-scalable-clustering-based-local-multi-label-classification-method
+  type: conference
+  year: 2016
+  title: A Scalable Clustering-Based Local Multi-Label Classification Method
+  authors: '**Lu Sun**, Mineichi Kudo and Keigo Kimura'
+  venue: in Proceedings of the 22nd European Conference on Artificial Intelligence (ECAI 2016), 261-268, 2016, The
+    Hague, Netherlands.
+- id: novel-fast-license-plate-location-method-based-on-hierarchical-strategy
+  type: journal
+  year: 2015
+  title: Novel Fast License Plate Location Method Based on Hierarchical Strategy
+  authors: Jipeng Huang, **Lu Sun**, Shuang Qiao and Jianing Sun
+  venue: 'Journal of Jilin University, 45(2): 639-644, 2015. (in Chinese)'
+  links:
+  - label: DOI
+    url: https://doi.org/10.13229/j.cnki.jdxbgxb201502045
+- id: dimension-reduction-using-nonnegative-matrix-tri-factorization-in-multi-label-classification
+  type: conference
+  year: 2015
+  title: Dimension Reduction Using Nonnegative Matrix Tri-Factorization in Multi-label Classification
+  authors: Keigo Kimura, Mineichi Kudo and **Lu Sun**
+  venue: 'in Proceedings of the 21st International Conference on Parallel & Distributed Processing Techniques &
+    Applications: Workshop on Mathematical Modeling and Problem Solving (PDPTA 2015), 250-255, 2015, Las Vegas,
+    USA.'
+- id: polytree-augmented-classifier-chains-for-multi-label-classification
+  type: conference
+  year: 2015
+  title: Polytree-Augmented Classifier Chains for Multi-Label Classification
+  authors: '**Lu Sun** and Mineichi Kudo'
+  venue: in Proceedings of the 24th International Joint Conference of Artificial Intelligence (IJCAI 2015), 3834-3840,
+    2015, Buenos Aires, Argentina.

@@ -26,22 +26,34 @@ $(document).ready(function(){
   // init sticky sidebar
   $(".sticky").Stickyfill();
 
+  var $profileButton = $(".author__urls-wrapper button");
+  var $profileLinks = $(".author__urls");
+  var profileCompact;
+
+  var setProfileMenu = function(open, returnFocus) {
+    $profileLinks.stop(true, true).toggle(open);
+    $profileButton.toggleClass("open", open)
+      .attr("aria-expanded", open ? "true" : "false");
+    if (returnFocus && $profileButton.is(":visible")) {
+      $profileButton.focus();
+    }
+  };
+
   var stickySideBar = function(){
-    var show = $(".author__urls-wrapper button").length === 0 ? $(window).width() > 1024 : !$(".author__urls-wrapper button").is(":visible");
-    // console.log("has button: " + $(".author__urls-wrapper button").length === 0);
-    // console.log("Window Width: " + windowWidth);
-    // console.log("show: " + show);
-    //old code was if($(window).width() > 1024)
+    var show = $profileButton.length === 0 ? $(window).width() > 1024 : !$profileButton.is(":visible");
     if (show) {
       // fix
       Stickyfill.rebuild();
       Stickyfill.init();
-      $(".author__urls").show();
+      setProfileMenu(true, false);
     } else {
       // unfix
       Stickyfill.stop();
-      $(".author__urls").hide();
+      if (profileCompact !== true) {
+        setProfileMenu(false, false);
+      }
     }
+    profileCompact = !show;
   };
 
   stickySideBar();
@@ -50,11 +62,22 @@ $(document).ready(function(){
     stickySideBar();
   });
 
-  // Follow menu drop down
+  // Contact links on small screens; keyboard and pointer state stay in sync.
 
-  $(".author__urls-wrapper button").on("click", function() {
-    $(".author__urls").fadeToggle("fast", function() {});
-    $(".author__urls-wrapper button").toggleClass("open");
+  $profileButton.on("click", function() {
+    setProfileMenu($profileButton.attr("aria-expanded") !== "true", false);
+  });
+
+  $(document).on("click focusin", function(event) {
+    if (profileCompact && !$(event.target).closest(".author__urls-wrapper").length) {
+      setProfileMenu(false, false);
+    }
+  });
+
+  $(document).on("keydown", function(event) {
+    if ((event.key === "Escape" || event.keyCode === 27) && profileCompact && $profileButton.attr("aria-expanded") === "true") {
+      setProfileMenu(false, true);
+    }
   });
 
   // init smooth scroll

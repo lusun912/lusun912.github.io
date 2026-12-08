@@ -3,14 +3,17 @@ main:
   - title: "Publications"
     url: /publication/
     
-  - title: "Research Group"
-    url: /member/
-  
   - title: "Research"
     url: /research/  
     
   - title: "Teaching"
     url: /teaching/   
+
+  - title: "CV & Service"
+    url: /cv/
+
+  - title: "Alumni"
+    url: /member/
 
   #- title: "Talks"
   #  url: /talks/    
@@ -27,5 +30,5 @@ main:
  # - title: "Position Opennings"
   #  url: /positions/
     
-  - title: "Favorite Pictures"
+  - title: "Photos"
     url: /pictures/

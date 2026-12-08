@@ -1,6 +1,8 @@
 ---
 layout: archive
 title: "Teaching"
+excerpt: "Courses and lectures taught by Lu Sun at Tohoku University, Kyoto University, and ShanghaiTech University."
+last_modified_at: 2026-12-08
 permalink: /teaching/
 author_profile: true
 redirect_from:
