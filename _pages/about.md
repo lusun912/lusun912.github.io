@@ -22,3 +22,15 @@ Sendai 980-0845, Japan
 
 **Research Interests**:  
 Efficient and Interpretable Machine Learning, AI for Science
+
+I develop methods for model compression, structured sparsity, and interpretable learning, with a recent focus on efficient large language models. My work also explores generative and geometric learning for materials discovery. See [Research](/research/) for an overview and [Publications](/publication/) for the complete paper list.
+
+## Recent Highlights
+
+* **AAAI 2027:** Two papers have been accepted: *One Generator, Any Budget: Conditional Architecture Generation for One-Shot LLM Compression* (with Motoki Shiga and Jun Sakuma), and *Factor-Prune: Structured Hessians Bridge Efficient and Optimal One-Shot LLM Pruning* (with Motoki Shiga).
+* **2026 publications:** Recent work on efficient LLMs includes [*The Benchmark Illusion* at EMNLP 2026](https://aclanthology.org/2026.emnlp-main.2313/), *GRES* and *Input-Adaptive Depth Routing* at ICDM 2026, and *Learning Semi-Structured Sparsity* at ICLR 2026. Our [IJCAI-ECAI 2026 paper](https://doi.org/10.24963/ijcai.2026/542) studies local feature selection with a variational information bottleneck. Full citations are available on the [Publications page](/publication/).
+* **Teaching:** On November 18, 2026, I gave the lecture *Model Compression for DNNs and LLMs* in **Advanced Applied Data Analysis / 先端応用データ解析 (IM20500584)** at Tohoku University. See [Teaching](/teaching/) for course details.
+
+## Academic Profiles
+
+[Google Scholar](https://scholar.google.com/citations?hl=en&user=TOwN47oAAAAJ) · [researchmap](https://researchmap.jp/lu-sun) · [ORCID](https://orcid.org/0000-0001-8126-2982)
