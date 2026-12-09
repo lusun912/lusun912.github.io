@@ -14,7 +14,6 @@ redirect_from:
 **Advanced Applied Data Analysis / 先端応用データ解析 (IM20500584)** <br />
 2026, Tohoku University <br />
 Lecture: Model Compression for DNNs and LLMs <br />
-Lecturer: Lu Sun; November 18, 2026
 
 **Introduction to Drug Discovery Informatics** <br />
 Kyoto University (Part-Time Lecturer) <br />
