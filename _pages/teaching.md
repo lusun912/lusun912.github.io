@@ -17,9 +17,7 @@ Lecture: Model Compression for DNNs and LLMs <br />
 
 **Introduction to Drug Discovery Informatics** <br />
 Kyoto University (Part-Time Lecturer) <br />
-Appointments: April 1–September 30, 2025; April 1–September 30, 2026 <br />
-Lecture topic: Interpretable and Efficient Machine Learning <br />
-Bioinformatics Center, Institute for Chemical Research, Uji Campus (in person)
+Lecture: Interpretable and Efficient Machine Learning
 
 **CS182–Introduction to Machine Learning** <br />
 2022 Spring, 2023 Spring, 2023 Fall, ShanghaiTech University
