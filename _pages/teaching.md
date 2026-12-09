@@ -16,7 +16,7 @@ redirect_from:
 Lecture: Model Compression for DNNs and LLMs <br />
 
 **Introduction to Drug Discovery Informatics** <br />
-Kyoto University (Part-Time Lecturer) <br />
+2025 Spring, 2026 Spring, Kyoto University (Part-Time Lecturer) <br />
 Lecture: Interpretable and Efficient Machine Learning
 
 **CS182–Introduction to Machine Learning** <br />
