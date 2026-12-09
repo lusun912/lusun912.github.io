@@ -11,8 +11,8 @@ redirect_from:
 
 {% include base_path %}
 
-**Advanced Applied Data Analysis / 先端応用データ解析 (IM20500584)** <br />
-2026, Tohoku University <br />
+**Advanced Applied Data Analysis** <br />
+2026 Fall, Tohoku University <br />
 Lecture: Model Compression for DNNs and LLMs <br />
 
 **Introduction to Drug Discovery Informatics** <br />
