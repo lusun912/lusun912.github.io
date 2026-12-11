@@ -11,7 +11,7 @@
 - id: factor-prune
   type: conference
   year: 2027
-  title: 'Factor-Prune: Structured Hessians Bridge Efficient and Optimal One-Shot LLM Pruning'
+  title: 'Factor-Prune: Structured Hessians Bridge Metric-Based and Reconstruction-Based One-Shot LLM Pruning'
   authors: '**Lu Sun** and Motoki Shiga'
   venue: the 41st AAAI Conference on Artificial Intelligence (AAAI 2027), 2027, Montreal, Canada.
   status: Accepted
